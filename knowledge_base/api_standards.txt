@@ -1,0 +1,22 @@
+API DEVELOPMENT STANDARDS
+
+All REST API endpoints must return JSON responses.
+
+Every API must expose a GET /health endpoint for health monitoring.
+
+The health endpoint must return HTTP 200 with the response:
+{"service_status": "healthy", "version": "1.0"}
+
+API endpoints must use appropriate HTTP methods.
+
+GET is used to retrieve resources.
+POST is used to create resources.
+PUT is used to replace resources.
+PATCH is used to partially update resources.
+DELETE is used to remove resources.
+
+All application-specific error responses must contain an error_code and message field.
+
+Sensitive information such as passwords, API keys, and authentication tokens must never be exposed in API responses.
+
+API input must be validated before processing.

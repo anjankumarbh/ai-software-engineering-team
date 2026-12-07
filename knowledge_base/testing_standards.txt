@@ -1,0 +1,21 @@
+SOFTWARE TESTING STANDARDS
+
+Every generated application must include automated tests.
+
+Tests must be placed inside a dedicated tests directory.
+
+Every public function must have at least one positive test case.
+
+Important edge cases must have negative test cases.
+
+Arithmetic operations must be tested using positive numbers, negative numbers, and zero.
+
+Division by zero must have a dedicated test case.
+
+REST API tests must verify both HTTP status codes and response bodies.
+
+Synchronous functions must not be executed using asyncio.run.
+
+External services should be mocked during unit testing when appropriate.
+
+A project cannot be considered successfully validated when zero tests have been executed.

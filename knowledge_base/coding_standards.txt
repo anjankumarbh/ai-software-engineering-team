@@ -1,0 +1,21 @@
+PYTHON CODING STANDARDS
+
+Python code must follow PEP 8 naming and formatting conventions.
+
+Functions and variables should use descriptive snake_case names.
+
+Classes should use PascalCase names.
+
+Business logic should be separated from user interface and API routing logic.
+
+Functions should perform a single well-defined responsibility.
+
+Public functions should include type hints and meaningful docstrings.
+
+Application configuration should be separated from business logic.
+
+API keys and credentials must be loaded from environment variables.
+
+Exceptions should be handled explicitly without silently suppressing errors.
+
+Code readability and maintainability should be prioritized over unnecessary optimization.

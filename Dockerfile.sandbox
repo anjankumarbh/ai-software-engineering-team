@@ -1,0 +1,18 @@
+FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+ENV HOME=/tmp
+
+RUN python -m pip install --no-cache-dir \
+    pytest \
+    fastapi \
+    httpx \
+    pydantic \
+    uvicorn
+
+WORKDIR /workspace
+
+USER 1000:1000
+
+CMD ["python", "--version"]

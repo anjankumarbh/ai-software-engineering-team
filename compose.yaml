@@ -1,0 +1,19 @@
+services:
+
+  frontend:
+
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+
+    image: ai-team-frontend:v1
+
+    container_name: ai-team-frontend
+
+    ports:
+      - "127.0.0.1:8080:80"
+
+    restart: unless-stopped
+
+    security_opt:
+      - no-new-privileges:true
