@@ -138,6 +138,33 @@ Version 1 is intended for local, single-user demonstrations.
 - Automated CI/CD
 - Advanced evaluation and monitoring
 
-## Project Status
+## Version 1.0.0 — Stable Release
 
-Version 1 — Functional local deployment.
+### Deployment and Verification
+
+- Local production deployment using Docker Compose and Nginx.
+- Private HTTPS remote access using Tailscale Serve.
+- Restricted network access policies.
+- Remote connectivity verified using Android mobile data.
+- Persistent asynchronous runtime for agent execution.
+- Workflow recovery verified after an actual execution failure.
+- Automated frontend state refresh after workflow errors.
+- GitHub Actions CI with Python syntax verification, frontend linting and production build checks.
+- Startup and shutdown automation.
+
+### Known Limitations
+
+- Desktop-first UI with limited mobile responsiveness.
+- Shared project workspace, history and agent memory.
+- Basic API key authentication without individual user accounts.
+- One unfinished workflow at a time.
+- Limited workflow recovery capabilities.
+- No real-time agent progress streaming.
+- Host machine must remain active for remote access.
+- Independent external-user access restrictions require further testing.
+
+### Release Status
+
+Version 1.0.0 is a functional portfolio and demonstration release.
+
+It is intended for local use and controlled private demonstrations, not unrestricted public or commercial deployment.
